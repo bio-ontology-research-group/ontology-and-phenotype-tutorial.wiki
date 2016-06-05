@@ -41,7 +41,7 @@ Here you will soon find all materials developed for the tutorial, including slid
 * [Protege Ontology Editor](http://protege.stanford.edu/)
 * [AgreementMaker Light](https://github.com/AgreementMakerLight)
 * [Exomiser](http://www.sanger.ac.uk/science/tools/exomiser)
-* [BioPortal)(http://bioportal.bioontology.org)
+* [BioPortal](http://bioportal.bioontology.org)
 * [AberOWL](http://aber-owl.net)
 * [PhenomeNET](http://phenomebrowser.net)
 
