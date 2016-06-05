@@ -30,7 +30,7 @@ The tutorial is aimed at **computational biologists** and (bio-)medical **inform
 |15:30-16:15 | Complex diseases, physiology, disease modules and networks | Paul Schofield | tbd | |
 | 16:15-17:00 | Discussion: discuss problems brought up by the audience; ontologies and the EHR; ontology mapping | all | tbd | |
 
-# Requirements by participants
+# Participant Requirements
 
 All participants must have a laptop with Protege installed and a web browser to access BioPortal and AberOWL.
 
