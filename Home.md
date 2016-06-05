@@ -2,6 +2,10 @@
 
 Welcome to the tutorial website for the tutorial "Bio-ontologies and their role in analyzing personal genome data". The tutorial will initially be presented at [ECCB 2016](http://www.eccb2016.org/) on 4 September 2016.
 
+## Aim
+
+The aim of the tutorial is to introduce recent advances in **using biomedical ontologies for data analysis**, in particular for the **interpretation of personal genome data**.
+
 ## Presenters
 
 * [Dr Paul N Schofield](http://www.pdn.cam.ac.uk/directory/paul-schofield), University Reader in Biomedical Informatics, Department of Physiology, Development and Neuroscience, University of Cambridge
