@@ -8,6 +8,9 @@
 - [Contribution](#contribution)
 - [Materials](#materials)
   - Slides
+  - Lecture notes
+  - Software
+  - Further reading
 - [Contact](#contact)
 
 <!-- /MarkdownTOC -->
