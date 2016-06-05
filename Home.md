@@ -56,3 +56,7 @@ Libraries, mainly for developers (optional, not required for the tutorial):
 * [Semantic Measures Library](http://www.semantic-measures-library.org/)
 
 ### Additional reading material
+
+# Contact
+
+For any questions related to the tutorial, or requests for topics to cover in the course, please send a mail to [phenotype-ontology-tutorial@googlegroups.com](mailto:phenotype-ontology-tutorial@googlegroups.com). The mailinglist will remain active after the tutorial and can be used for post-tutorial discussions.
