@@ -18,15 +18,15 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 
 ## Tutorial outline
 
-| Time 	| Topic	| Presenter  	|
-|---	|---	|---	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
+| Time 	| Topic	| Presenter | Lecture materials |
+|---	|---	|---	|--- |
+| 9-10 	| Welcome and introduction  	| Paul Schofield  	| [The role of ontologies in biological and biomedical research: a functional perspective](http://bib.oxfordjournals.org/content/16/6/1069) |
+|   	|   	|   	| |
+|   	|   	|   	| |
+|   	|   	|   	| |
+|   	|   	|   	| |
+|   	|   	|   	| |
+|   	|   	|   	| |
 
 ## Materials
 
