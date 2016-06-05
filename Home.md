@@ -24,7 +24,7 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 | 10-11	| Ontology Basics: classes, relations, axioms; relations between ontologies and graphs | Robert Hoehndorf | | [Relations as patterns: bridging the gap between OBO and OWL](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-441)|
 | 11-12	| Phenotype ontologies: PATO and EQ | George Gkoutos | | [Building mouse phenotype ontologies](http://www.ncbi.nlm.nih.gov/pubmed/14992502) |
 | 12-13	| Lunch break | All | | [Diet and Weight Management](http://www.webmd.com/diet/) |
-| 13-15	| Informations of phenotype ontologies, computational analysis of phenotype data | [Lecture slides](https://github.com/bio-ontology-research-group/ontology-and-phenotype-tutorial/raw/master/informatics-of-phenotypes/informatics.pdf) | Robert Hoehndorf | [PhenomeNET: a whole-phenome approach to disease gene discovery](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3185433/)|
+| 13-15	| Informations of phenotype ontologies, computational analysis of phenotype data | Robert Hoehndorf |[Lecture slides](https://github.com/bio-ontology-research-group/ontology-and-phenotype-tutorial/raw/master/informatics-of-phenotypes/informatics.pdf) | [PhenomeNET: a whole-phenome approach to disease gene discovery](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3185433/)|
 | 15-16	| The role of ontologies in the analysis of personal genome data | Imene Boudellioua | | [Improved exome prioritization of disease genes through cross-species phenotype comparison](http://genome.cshlp.org/content/24/2/340.long) |
 | 16-17	| Discussion: discuss problems brought up by the audience; ontologies and the EHR; ontology mapping | all | | |
 
