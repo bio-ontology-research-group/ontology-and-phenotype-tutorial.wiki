@@ -15,3 +15,16 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 * [Dr Paul N Schofield](http://www.pdn.cam.ac.uk/directory/paul-schofield), University Reader in Biomedical Informatics, Department of Physiology, Development and Neuroscience, University of Cambridge
 * [Prof Robert Hoehndorf](http://leechuck.de), Assistant Professor of Computer Science, Computational Bioscience Research Center, King Abdullah University of Science and Technology
 * [Prof Georgios V Gkoutos](http://www.birmingham.ac.uk/staff/profiles/cancer-genomic/gkoutos-georgios.aspx), Professor of Clinical Bioinformatics, College of Medical and Dental Sciences, Institute of Cancer and Genomic Sciences, Centre for Computational Biology, University of Birmingham
+
+## Tutorial outline
+
+
+## Materials
+
+Here you will soon find all materials developed for the tutorial, including slides, lecture notes, software tools and reading material.
+
+### Software and libraries
+
+* [Protege Ontology Editor](http://protege.stanford.edu/)
+* [OWL API](http://owlapi.sourceforge.net)
+* [ELK Reasoner](https://github.com/liveontologies/elk-reasoner)
