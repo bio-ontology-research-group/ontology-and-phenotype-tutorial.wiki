@@ -27,7 +27,7 @@ The tutorial is aimed at **computational biologists** and (bio-)medical **inform
 | 13:30-14:15 | Informatics of phenotype ontologies, computational analysis of phenotype data | Robert Hoehndorf |[Lecture slides](https://github.com/bio-ontology-research-group/ontology-and-phenotype-tutorial/raw/master/informatics-of-phenotypes/informatics.pdf) | [PhenomeNET: a whole-phenome approach to disease gene discovery](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3185433/)|
 | 14:15-15:00 | The role of ontologies in the analysis of personal genome data | Imene Boudellioua | tbd | [Improved exome prioritization of disease genes through cross-species phenotype comparison](http://genome.cshlp.org/content/24/2/340.long) |
 |15:00-15:30 | Coffee Break | all | | |
-|15:30-16:16 | Complex diseases, physiology, disease modules and networks | Paul Schofield | tbd | |
+|15:30-16:15 | Complex diseases, physiology, disease modules and networks | Paul Schofield | tbd | |
 | 16:15-17:00 | Discussion: discuss problems brought up by the audience; ontologies and the EHR; ontology mapping | all | tbd | |
 
 # Requirements by participants
