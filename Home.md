@@ -1,3 +1,9 @@
 # Bio-ontologies and their role in analyzing personal genome data
 
 Welcome to the tutorial website for the tutorial "Bio-ontologies and their role in analyzing personal genome data". The tutorial will initially be presented at [ECCB 2016](http://www.eccb2016.org/) on 4 September 2016.
+
+## Presenters
+
+* [Dr Paul N Schofield](http://www.pdn.cam.ac.uk/directory/paul-schofield), University Reader in Biomedical Informatics, Department of Physiology, Development and Neuroscience, University of Cambridge
+* [Prof Robert Hoehndorf](http://leechuck.de), Assistant Professor of Computer Science, Computational Bioscience Research Center, King Abdullah University of Science and Technology
+* [Prof Georgios V Gkoutos](http://www.birmingham.ac.uk/staff/profiles/cancer-genomic/gkoutos-georgios.aspx), Professor of Clinical Bioinformatics, College of Medical and Dental Sciences, Institute of Cancer and Genomic Sciences, Centre for Computational Biology, University of Birmingham
