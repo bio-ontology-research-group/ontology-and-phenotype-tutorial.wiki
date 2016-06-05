@@ -42,6 +42,16 @@ Here you will soon find all materials developed for the tutorial, including slid
 
 ## Lecture notes
 
+## Worksheets
+
+Worksheets contain small problems to be solved in the tutorial.
+
+1. Finding and browsing an ontology
+2. Editing an ontology in Protege: understanding classes, relations and axioms
+3. Annotating with PATO and EQ
+4. Generating a phenotype ontology from EQ annotations
+5. Finding causal variants in genome sequences: analyzing a VCF file
+
 ## Software and libraries
 
 Working with ontologies:
