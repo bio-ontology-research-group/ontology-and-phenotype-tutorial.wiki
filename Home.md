@@ -20,7 +20,7 @@ The tutorial is aimed at **computational biologists** and (bio-)medical **inform
 
 | Time 	| Topic	| Presenter | Slides| Lecture materials, additional reading |
 |---	|---	|---	|--- |--- |
-| 9-9:45 | Welcome and introduction;  | Paul Schofield | tbd | [The role of ontologies in biological and biomedical research: a functional perspective](http://bib.oxfordjournals.org/content/16/6/1069) |
+| 9:00-9:45 | Welcome and introduction;  | Paul Schofield | tbd | [The role of ontologies in biological and biomedical research: a functional perspective](http://bib.oxfordjournals.org/content/16/6/1069) |
 | 9:45-11:00 | Ontology Basics: classes, relations, axioms; relations between ontologies and graphs | Robert Hoehndorf | tbd | [Relations as patterns: bridging the gap between OBO and OWL](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-441)|
 | 10:30-11:00 | Coffee Break | all | | |
 | 11:00-12:30 | Phenotype ontologies: PATO and EQ | George Gkoutos | tbd | [Building mouse phenotype ontologies](http://www.ncbi.nlm.nih.gov/pubmed/14992502) |
