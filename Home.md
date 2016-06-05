@@ -23,8 +23,14 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 
 Here you will soon find all materials developed for the tutorial, including slides, lecture notes, software tools and reading material.
 
+### Slides
+
+### Lecture notes
+
 ### Software and libraries
 
 * [Protege Ontology Editor](http://protege.stanford.edu/)
 * [OWL API](http://owlapi.sourceforge.net)
 * [ELK Reasoner](https://github.com/liveontologies/elk-reasoner)
+
+### Additional reading material
