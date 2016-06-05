@@ -48,9 +48,9 @@ Worksheets contain small problems to be solved in the tutorial.
 
 1. Finding and browsing an ontology
 2. Editing an ontology in Protege: understanding classes, relations and axioms
-3. Annotating with PATO and EQ
+3. Annotating with the Phenotype and Trait Ontology (PATO) and the Entity-Quality (EQ) formalism.
 4. Generating a phenotype ontology from EQ annotations
-5. Finding causal variants in genome sequences: analyzing a VCF file
+5. Finding causal variants in personal genome sequences: analyzing a Variant Call Format (VCF) file
 
 ## Software and libraries
 
