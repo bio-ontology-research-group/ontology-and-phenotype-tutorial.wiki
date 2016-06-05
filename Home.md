@@ -38,15 +38,21 @@ Here you will soon find all materials developed for the tutorial, including slid
 
 ### Software and libraries
 
+Working with ontologies:
 * [Protege Ontology Editor](http://protege.stanford.edu/)
-* [AgreementMaker Light](https://github.com/AgreementMakerLight)
-* [Exomiser](http://www.sanger.ac.uk/science/tools/exomiser)
 * [BioPortal](http://bioportal.bioontology.org)
 * [AberOWL](http://aber-owl.net)
+
+Ontology Matching:
+* [AgreementMaker Light](https://github.com/AgreementMakerLight)
+
+Analyzing genomic data with ontologies:
+* [Exomiser](http://www.sanger.ac.uk/science/tools/exomiser)
 * [PhenomeNET](http://phenomebrowser.net)
 
-Optional (mainly for developers):
+Libraries, mainly for developers (optional, not required for the tutorial):
 * [OWL API](http://owlapi.sourceforge.net)
 * [ELK Reasoner](https://github.com/liveontologies/elk-reasoner)
+* [Semantic Measures Library](http://www.semantic-measures-library.org/)
 
 ### Additional reading material
