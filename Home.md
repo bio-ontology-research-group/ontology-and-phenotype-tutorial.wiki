@@ -1,22 +1,20 @@
-# Bio-ontologies and their role in analyzing personal genome data
-
 Welcome to the tutorial website for the tutorial "Bio-ontologies and their role in analyzing personal genome data". The tutorial will initially be presented at [ECCB 2016](http://www.eccb2016.org/) on 4 September 2016.
 
-## Aim
+# Aim
 
 The aim of the tutorial is to introduce recent advances in **using biomedical ontologies for data analysis**, in particular for the **interpretation of personal genome data** and identifying **causal variants** underlying a phenotype or disease.
 
-## Target audience
+# Target audience
 
 The tutorial is aimed at **computational biologists** and (bio-)medical **informaticians** interested in incorporating ontologies, in particular phenotype ontologies, into their analysis pipelines. **Clinicians**, **biologists**, and **pharmacologists** with basic informatics expertise will also find the course accessible and useful.
 
-## Presenters
+# Presenters
 
 * [Dr Paul N Schofield](http://www.pdn.cam.ac.uk/directory/paul-schofield), University Reader in Biomedical Informatics, Department of Physiology, Development and Neuroscience, University of Cambridge
 * [Prof Robert Hoehndorf](http://leechuck.de), Assistant Professor of Computer Science, Computational Bioscience Research Center, King Abdullah University of Science and Technology
 * [Prof Georgios V Gkoutos](http://www.birmingham.ac.uk/staff/profiles/cancer-genomic/gkoutos-georgios.aspx), Professor of Clinical Bioinformatics, College of Medical and Dental Sciences, Institute of Cancer and Genomic Sciences, Centre for Computational Biology, University of Birmingham
 
-## Tutorial outline
+# Tutorial outline
 
 | Time 	| Topic	| Presenter | Slides| Lecture materials, additional reading |
 |---	|---	|---	|--- |--- |
@@ -30,19 +28,19 @@ The tutorial is aimed at **computational biologists** and (bio-)medical **inform
 | 15:30-16:15 | The role of ontologies in the analysis of personal genome data | Imene Boudellioua | tbd | [Improved exome prioritization of disease genes through cross-species phenotype comparison](http://genome.cshlp.org/content/24/2/340.long) |
 | 16:15-17:00 | Discussion: discuss problems brought up by the audience; ontologies and the EHR; ontology mapping | all | tbd | |
 
-## Requirements by participants
+# Requirements by participants
 
 All participants must have a laptop with Protege installed and a web browser to access BioPortal and AberOWL.
 
-## Materials
+# Materials
 
 Here you will soon find all materials developed for the tutorial, including slides, lecture notes, software tools and reading material.
 
-### Slides
+## Slides
 
-### Lecture notes
+## Lecture notes
 
-### Software and libraries
+## Software and libraries
 
 Working with ontologies:
 * [Protege Ontology Editor](http://protege.stanford.edu/)
@@ -61,7 +59,7 @@ Libraries, mainly for developers (optional, not required for the tutorial):
 * [ELK Reasoner](https://github.com/liveontologies/elk-reasoner)
 * [Semantic Measures Library](http://www.semantic-measures-library.org/)
 
-### Additional reading material
+## Additional reading material
 
 # Contact
 
