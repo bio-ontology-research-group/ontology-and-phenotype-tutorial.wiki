@@ -28,6 +28,10 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 | 15-16	| The role of ontologies in the analysis of personal genome data | Imene Boudellioua | tbd | [Improved exome prioritization of disease genes through cross-species phenotype comparison](http://genome.cshlp.org/content/24/2/340.long) |
 | 16-17	| Discussion: discuss problems brought up by the audience; ontologies and the EHR; ontology mapping | all | tbd | |
 
+## Requirements by participants
+
+All participants must have a laptop with Protege installed and a web browser to access BioPortal and AberOWL.
+
 ## Materials
 
 Here you will soon find all materials developed for the tutorial, including slides, lecture notes, software tools and reading material.
