@@ -7,6 +7,7 @@
 - [Requirements](#requirements-by-participants)
 - [Contribution](#contribution)
 - [Materials](#materials)
+  - Slides
 - [Contact](#contact)
 
 <!-- /MarkdownTOC -->
