@@ -8,7 +8,7 @@ The aim of the tutorial is to introduce recent advances in **using biomedical on
 
 ## Target audience
 
-The tutorial is aimed at computational biologists and (bio-)medical informaticians interested in incorporating ontologies, in particular phenotype ontologies, into their analysis pipelines. Clinicians, biologists, and pharmacologists with basic informatics expertise will also find the course accessible and useful.
+The tutorial is aimed at **computational biologists** and (bio-)medical **informaticians** interested in incorporating ontologies, in particular phenotype ontologies, into their analysis pipelines. **Clinicians**, **biologists**, and **pharmacologists** with basic informatics expertise will also find the course accessible and useful.
 
 ## Presenters
 
