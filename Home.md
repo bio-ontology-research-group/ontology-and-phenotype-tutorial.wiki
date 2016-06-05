@@ -21,8 +21,8 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 | Time 	| Topic	| Presenter | Lecture materials |
 |---	|---	|---	|--- |
 | 9-10 	| Welcome and introduction  	| Paul Schofield  	| [The role of ontologies in biological and biomedical research: a functional perspective](http://bib.oxfordjournals.org/content/16/6/1069) |
-|   	|   	|   	| |
-|   	|   	|   	| |
+| 10-11	| Ontology Basics: classes, relations, axioms; relations between ontologies and graphs | Robert Hoehndorf | [Relations as patterns: bridging the gap between OBO and OWL](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-441)|
+| 11-12	| Phenotype ontologies: PATO and EQ | George Gkoutos	| [Building mouse phenotype ontologies](http://www.ncbi.nlm.nih.gov/pubmed/14992502) |
 |   	|   	|   	| |
 |   	|   	|   	| |
 |   	|   	|   	| |
