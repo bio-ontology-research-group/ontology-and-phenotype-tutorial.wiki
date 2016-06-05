@@ -6,6 +6,10 @@ Welcome to the tutorial website for the tutorial "Bio-ontologies and their role 
 
 The aim of the tutorial is to introduce recent advances in **using biomedical ontologies for data analysis**, in particular for the **interpretation of personal genome data**.
 
+## Target audience
+
+The tutorial is aimed at computational biologists and (bio-)medical informaticians interested in incorporating ontologies, in particular phenotype ontologies, into their analysis pipelines. Clinicians, biologists, and pharmacologists with basic informatics expertise will also find the course accessible and useful.
+
 ## Presenters
 
 * [Dr Paul N Schofield](http://www.pdn.cam.ac.uk/directory/paul-schofield), University Reader in Biomedical Informatics, Department of Physiology, Development and Neuroscience, University of Cambridge
