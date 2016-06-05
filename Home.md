@@ -18,6 +18,15 @@ The tutorial is aimed at computational biologists and (bio-)medical informaticia
 
 ## Tutorial outline
 
+| Time 	| Topic	| Presenter  	|
+|---	|---	|---	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
 
 ## Materials
 
