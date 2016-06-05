@@ -24,7 +24,7 @@ The tutorial is aimed at **computational biologists** and (bio-)medical **inform
 | 10:30-11:00 | Coffee Break | all | | |
 | 11:00-12:30 | Phenotype ontologies: PATO and EQ | George Gkoutos | tbd | [Building mouse phenotype ontologies](http://www.ncbi.nlm.nih.gov/pubmed/14992502) |
 | 12:30-13:30 | Lunch break | All | | [Diet and Weight Management](http://www.webmd.com/diet/) |
-| 13:30-15:00 | Informations of phenotype ontologies, computational analysis of phenotype data | Robert Hoehndorf |[Lecture slides](https://github.com/bio-ontology-research-group/ontology-and-phenotype-tutorial/raw/master/informatics-of-phenotypes/informatics.pdf) | [PhenomeNET: a whole-phenome approach to disease gene discovery](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3185433/)|
+| 13:30-15:00 | Informatics of phenotype ontologies, computational analysis of phenotype data | Robert Hoehndorf |[Lecture slides](https://github.com/bio-ontology-research-group/ontology-and-phenotype-tutorial/raw/master/informatics-of-phenotypes/informatics.pdf) | [PhenomeNET: a whole-phenome approach to disease gene discovery](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3185433/)|
 |15:00-15:30 | Coffee Break | all | | |
 | 15:30-16:15 | The role of ontologies in the analysis of personal genome data | Imene Boudellioua | tbd | [Improved exome prioritization of disease genes through cross-species phenotype comparison](http://genome.cshlp.org/content/24/2/340.long) |
 | 16:15-17:00 | Discussion: discuss problems brought up by the audience; ontologies and the EHR; ontology mapping | all | tbd | |
