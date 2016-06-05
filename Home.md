@@ -4,7 +4,7 @@ Welcome to the tutorial website for the tutorial "Bio-ontologies and their role 
 
 ## Aim
 
-The aim of the tutorial is to introduce recent advances in **using biomedical ontologies for data analysis**, in particular for the **interpretation of personal genome data**.
+The aim of the tutorial is to introduce recent advances in **using biomedical ontologies for data analysis**, in particular for the **interpretation of personal genome data** and identifying **causal variants** underlying a phenotype or disease.
 
 ## Target audience
 
