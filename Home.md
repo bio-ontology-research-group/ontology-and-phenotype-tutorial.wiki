@@ -12,7 +12,7 @@ The tutorial is aimed at **computational biologists** and (bio-)medical **inform
 
 * [Dr Paul N Schofield](http://www.pdn.cam.ac.uk/directory/paul-schofield), University Reader in Biomedical Informatics, Department of Physiology, Development and Neuroscience, University of Cambridge
 * [Prof Robert Hoehndorf](http://leechuck.de), Assistant Professor of Computer Science, Computational Bioscience Research Center, King Abdullah University of Science and Technology
-* [Prof Georgios V Gkoutos](http://www.birmingham.ac.uk/staff/profiles/cancer-genomic/gkoutos-georgios.aspx), Professor of Clinical Bioinformatics, College of Medical and Dental Sciences, Institute of Cancer and Genomic Sciences, Centre for Computational Biology, University of Birmingham
+* Mr Luke Slater, College of Medical and Dental Sciences, Institute of Cancer and Genomic Sciences, Centre for Computational Biology, University of Birmingham
 * Ms Imene Boudellioua, PhD student, Computational Bioscience Research Center, King Abdullah University of Science and Technology
 
 # Tutorial outline
