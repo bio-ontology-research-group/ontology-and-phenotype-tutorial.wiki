@@ -42,16 +42,7 @@ Here you will soon find all materials developed for the tutorial, including slid
 
 ## Slides
 
-## Lecture notes
-
-## Worksheets
-
-Worksheets contain small problems to be solved in the tutorial.
-
-1. Finding and browsing an ontology
-2. Editing an ontology in Protege: understanding classes, relations and axioms
-3. Annotating with the Phenotype and Trait Ontology (PATO) and the Entity-Quality (EQ) formalism.
-4. Finding causal variants in personal genome sequences: analyzing a Variant Call Format (VCF) file
+Lecture slides are at http://aber-owl.net/aber-owl/diseasephenotypes/phenotype-tutorial/
 
 ## Software and libraries
 
